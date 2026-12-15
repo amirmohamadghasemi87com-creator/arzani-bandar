@@ -3,7 +3,7 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-COPY arzani_bandar.zip /tmp/project.zip
+COPY arzani-bandar-store.zip /tmp/project.zip
 
 RUN python -c "import zipfile; zipfile.ZipFile('/tmp/project.zip').extractall('/app')"
 
